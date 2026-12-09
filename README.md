@@ -1,40 +1,32 @@
+🚀 **Introducing AegisOps — Kubernetes Incident Intelligence & Risk-Aware Remediation**
 
-# Cartix
+I'm excited to share my MCA capstone project, **AegisOps**, developed with Atul Panwar.
 
-Cartix is a modern enterprise-grade e-commerce web application built with React, Tailwind CSS, Node.js, Express, MongoDB and TypeScript.
+AegisOps is a Kubernetes-focused incident management prototype designed to improve how cloud application failures are detected, investigated, and handled.
 
-## Run Locally
+**What I implemented:**
 
-### Backend
+🔹 Kubernetes-based application monitoring  
+🔹 Prometheus metrics and Grafana dashboards  
+🔹 Centralized logs and Kubernetes events using Grafana Alloy and Loki  
+🔹 Rule-based incident detection  
+🔹 Evidence-based probable Root Cause Analysis (RCA)  
+🔹 Risk-aware remediation with human approval  
+🔹 Controlled Kubernetes deployment scaling  
+🔹 Post-remediation recovery validation  
 
-1. Navigate to backend:
-```bash
-cd backend
-npm install
-cp .env.example .env
-```
-2. Update `.env` with your MongoDB connection.
-3. Seed database and start the backend:
-```bash
-npm run seed
-npm run dev
-```
+**Technology Stack:**
 
-### Frontend
+Kubernetes | Docker | AWS | Prometheus | Grafana | Grafana Alloy | Loki | Node.js | TypeScript
 
-1. Navigate to frontend:
-```bash
-cd frontend
-npm install
-npm run dev
-```
+One of the key goals of this project was to demonstrate a controlled incident response workflow rather than executing unrestricted automated Kubernetes actions.
 
-## Features
+This project strengthened my practical understanding of Kubernetes, cloud infrastructure, observability, monitoring, incident investigation, and DevOps automation.
 
-- JWT authentication with refresh tokens
-- Role-based authorization (admin/customer)
-- Product search, filters, sorting, pagination
-- Cart, wishlist, checkout, order history
-- Admin dashboard with analytics and management
-- Dark/Light mode, responsive design, glassmorphism
-- REST APIs with validation, security, rate limiting, helmet and CORS
+A special thanks to our project guide, **Mr. Avishek Sinha**, for his guidance.
+
+🎥 Here's a short walkthrough of AegisOps.
+
+I'm looking forward to building more in the Cloud & DevOps space!
+
+#DevOps #Kubernetes #AWS #CloudComputing #Prometheus #Grafana #Observability #SRE #TypeScript #MCA
