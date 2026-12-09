@@ -1,0 +1,45 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: cartix-frontend
+  namespace: cartix
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: cartix-frontend
+  template:
+    metadata:
+      labels:
+        app: cartix-frontend
+    spec:
+      containers:
+        - name: frontend
+          image: priyanshu066/cartix-frontend:v2
+          imagePullPolicy: IfNotPresent
+          ports:
+            - name: http
+              containerPort: 80
+              protocol: TCP
+
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: 80
+            initialDelaySeconds: 5
+            periodSeconds: 5
+
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: 80
+            initialDelaySeconds: 15
+            periodSeconds: 10
+
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 300m
+              memory: 256Mi

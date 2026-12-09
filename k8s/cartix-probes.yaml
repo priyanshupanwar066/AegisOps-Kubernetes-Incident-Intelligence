@@ -1,0 +1,35 @@
+
+apiVersion: monitoring.coreos.com/v1
+kind: Probe
+metadata:
+  name: cartix-backend-health
+  namespace: monitoring
+  labels:
+    release: monitoring
+spec:
+  interval: 30s
+  module: http_2xx
+  prober:
+    url: blackbox-prometheus-blackbox-exporter.monitoring.svc.cluster.local:9115
+  targets:
+    staticConfig:
+      static:
+        - http://cartix-backend.cartix.svc.cluster.local:5000/api/health
+
+---
+apiVersion: monitoring.coreos.com/v1
+kind: Probe
+metadata:
+  name: cartix-frontend-health
+  namespace: monitoring
+  labels:
+    release: monitoring
+spec:
+  interval: 30s
+  module: http_2xx
+  prober:
+    url: blackbox-prometheus-blackbox-exporter.monitoring.svc.cluster.local:9115
+  targets:
+    staticConfig:
+      static:
+        - http://cartix-frontend.cartix.svc.cluster.local/health
