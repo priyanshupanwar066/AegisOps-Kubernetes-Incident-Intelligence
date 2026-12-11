@@ -165,7 +165,6 @@ Configure the required environment variables and Kubernetes access according to 
 
 ## 📸 Screenshots & Demonstration
 
-Add actual project screenshots in this section.
 
 | Component | Screenshot |
 |---|---|
@@ -177,11 +176,6 @@ Add actual project screenshots in this section.
 | Remediation Approval | Add approval screenshot |
 | Recovery Validation | Add validation screenshot |
 
-### 🎥 Project Demo
-
-Add your screen-recorded project walkthrough here.
-
-**Demo Video:** Add video link
 
 ## 🔐 Security Considerations
 
